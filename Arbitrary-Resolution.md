@@ -10,4 +10,4 @@ make a bat file that runs
 "elac.exe ExeName.exe -hdtv1080"
 
 
-and it should run with arbitrary resolution you've set. If you need to turn down the resolution simple open the in-game ui and adjust the resolution down.
+and it should run with arbitrary resolution you've set. If you need to turn down the resolution simply open the in-game ui and adjust the resolution down.
