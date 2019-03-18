@@ -1,7 +1,7 @@
 Rename "resolution.ini.example" to "resolution.ini"
 
 
-set maxWidth and maxHeight.
+open the file and set maxWidth and maxHeight.
 
 
 make a bat file that runs
