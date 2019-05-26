@@ -1,10 +1,7 @@
 open the "graphics.ini" and set maxWidth and maxHeight. set customRes to true.
 
 
-make a bat file that runs below, or use diva_customRes.bat
-
-
-elac.exe "ExeName.exe -hdtv1080"
+use diva_customRes.bat
 
 
 and it should run with arbitrary resolution you've set.
