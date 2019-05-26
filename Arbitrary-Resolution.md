@@ -1,7 +1,7 @@
 open the "graphics.ini" and set maxWidth and maxHeight. set customRes to true.
 
 
-use diva_customRes.bat! do not run the exe directly and then open tlac!
+use diva_customRes.bat! do not run the exe directly and then open elac!
 
 
 and it should run with arbitrary resolution you've set.
